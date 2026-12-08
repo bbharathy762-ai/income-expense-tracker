@@ -1,4 +1,5 @@
-<img width="1343" height="633" alt="Screenshot 2026-12-07 112126" src="https://github.com/user-attachments/assets/8bac8b67-8ba4-4c0d-ae59-ce2ef4928c2b" /># Income & Expense Tracker
+# Income & Expense Tracker
+<img width="1343" height="633" alt="Screenshot 2026-12-07 112126" src="https://github.com/user-attachments/assets/8bac8b67-8ba4-4c0d-ae59-ce2ef4928c2b" />
 
 A responsive web application to manage daily income and expenses.
 
